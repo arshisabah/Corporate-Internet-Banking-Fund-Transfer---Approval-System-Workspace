@@ -1,0 +1,6 @@
+{
+  "name": "CIB Fund Transfer & Approval System Workspace",
+  "description": "An interactive microservices topology simulator, real-time banking workflow sandbox, and enterprise Spring Boot 3 / Java 17 production code exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
